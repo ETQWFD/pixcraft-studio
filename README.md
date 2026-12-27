@@ -22,11 +22,15 @@
 - **中文错误提示**：401 / 403、404、429、5xx、CORS / 网络失败均有明确提示；当严格的 OpenAI 兼容接口拒绝 `negative_prompt`、`quality`、`seed`、`response_format` 时，会自动去掉对应字段重试一次。
 - **响应式界面**：桌面双栏与 390px 移动端布局，全部样式、脚本与图标内联在一个 `index.html` 中，无外部依赖与 CDN。
 
+## 在线访问
+
+- GitHub Pages：<https://etqwfd.github.io/pixcraft-studio/>
+
 ## 部署
 
 本项目是纯静态单文件页面，可部署到任何静态托管服务：
 
-- **GitHub Pages**：推送仓库后在 `Settings → Pages` 选择 `main` 分支根目录，或将仓库导入静态托管平台。
+- **GitHub Pages**：本仓库已启用 `main` 分支根目录的 GitHub Pages，推送到 `main` 后自动更新。
 - **豆包 html**：使用 `lark-cli apps +deploy --file-path ./index.html` 发布为在线网页。
 - **自托管**：把 `index.html` 放到任意 Nginx / 对象存储 / 静态服务器即可，无需后端。
 
