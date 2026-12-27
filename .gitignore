@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tests/mock_server.log
+tests/mock_server.pid
+tests/shots/
